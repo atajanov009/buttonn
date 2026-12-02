@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #0b1020;
+}
+
+.btn {
+  position: relative;
+  padding: 3px;
+  border: none;
+  border-radius: 18px;
+  background: linear-gradient(
+    120deg, #00eaff, #8b5cf6,
+    #ff38b8, #00eaff
+  );
+  background-size: 300%;
+  animation: gradient 4s linear infinite;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.btn span {
+  display: block;
+  padding: 18px 42px;
+  border-radius: 15px;
+  background: #14182b;
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  transition: .3s;
+}
+
+.btn:hover {
+  transform: translateY(-5px) scale(1.04);
+  box-shadow: 0 0 30px #8b5cf688;
+}
+
+.btn:hover span {
+  background: transparent;
+}
+
+@keyframes gradient {
+  0% { background-position: 0%; }
+  100% { background-position: 300%; }
+}
+</style>
+</head>
+<body>
+
+<button class="btn" onclick="alert('Welcome!')">
+  <span>✦ EXPLORE NOW</span>
+</button>
+
+</body>
+</html>
